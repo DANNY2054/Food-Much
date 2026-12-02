@@ -1,0 +1,273 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+}
+
+body {
+    margin: 0px;
+    font-family: "Roboto";
+    padding-top: 10px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 15px;
+}
+
+.site-head {
+    top: 0;
+    width: 100%;
+    background-color: white;
+    position: fixed;
+
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+
+}
+
+.logo-image {
+    width: 80px;
+    height: 80px;
+}
+
+.nav-links li a {
+    padding: 8px 12px;
+    color: #323f4b;
+    font-size: 16px;
+}
+
+.nav-links {
+    width: 100%;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 0;
+    margin: 12px 0 0;
+}
+
+@media (min-width:768px) {
+    .nav-links {
+        width: auto;
+        margin-left: auto;
+        margin-top: 0;
+        justify-content: flex-end;
+    }
+}
+
+.banner {
+    height: 100vh;
+    background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/foodmunch-banner-bg.png");
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner-content {
+    text-align: center;
+}
+
+.banner h1 {
+    color: #ffffff;
+    font-size: 45px;
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+
+.banner p {
+    color: white;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.banner-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px
+}
+
+.custom-button {
+    background-color: #d0b200;
+    color: white;
+    border: none;
+}
+
+.custom-outline-button {
+    background: transparent;
+    color: #d0b200;
+    border: 1px solid #d0b200;
+}
+
+.custom-outline-button,
+.custom-button {
+    width: 130px;
+    height: 45px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 6px;
+    font-size: 20px;
+}
+
+.whychooseus {
+    background-color: #f9fbfe;
+
+}
+
+.wcu-section {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.wcu-section h1 {
+    font-size: 22px;
+}
+
+.features-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 22px
+}
+
+.features-card {
+    width: 100%;
+    max-width: 300px;
+    text-align: center;
+    padding: 24px;
+    border: 1px solid #e5eaf4;
+    border-radius: 12px;
+    background-color: white;
+
+}
+
+.features-card>img {
+    margin: auto;
+}
+
+.menu-header {
+    text-align: center;
+}
+
+.menu-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+
+}
+
+.menu-card {
+    width: 100%;
+    max-width: 260px;
+    background-color: white;
+    border-radius: 16px;
+    padding: 16px;
+    box-shadow: 1px 1px 1px #00000026;
+
+}
+
+.menu-card h1 {
+    margin-top: 16px;
+    color: #323f4b;
+    font-size: 24px;
+
+}
+
+.menu-card a {
+    color: #d0b200;
+    font-weight: 500;
+}
+
+.two-column {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.image-block {
+    width: 250px;
+}
+
+@media (min-width:768px) {
+    .two-column {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+
+    }
+
+    .two-column.reverse {
+        flex-direction: row-reverse;
+    }
+}
+
+.payment-icons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.payment-icons img {
+    margin: 20px;
+    width: 50px;
+    height: 50px;
+}
+
+.follow-us {
+    text-align: center;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin-top: 25px;
+}
+
+.social-icons span {
+    width: 100px;
+    height: 100px;
+    background-color: #faf7e8;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.site-footer {
+    background-color: #0d2436;
+    padding: 60px 0px;
+}
+
+.footer-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.footer-container p,
+.footer-container address {
+    color: #959ead;
+    font-size: 14px;
+}
+
+.footer-container address {
+    font-style: normal;
+}
